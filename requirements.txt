@@ -1,0 +1,10 @@
+# Core
+numpy
+pandas
+matplotlib
+statsmodels
+scikit-learn
+
+# Notebook
+jupyterlab
+ipywidgets
